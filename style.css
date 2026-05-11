@@ -189,7 +189,7 @@
     justify-content: center;
     align-items: center;
 
-    background-image: url("../assets/spidermanHeader.png");
+    background-image: url("assets/spidermanHeader.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -233,7 +233,7 @@
 /* SECTION ORIGINE */
 
 .origine {
-    background-image: linear-gradient(rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0.72)), url(../assets/spidermanHistoire.jpeg);
+    background-image: linear-gradient(rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0.72)), url(assets/spidermanHistoire.jpeg);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -315,7 +315,7 @@
     padding: 120px 0;
     background:
         linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.85)),
-        url("../assets/spidermanFondTimeline.jpg");
+        url("assets/spidermanFondTimeline.jpg");
 
     background-size: cover;
     background-position: center;
@@ -619,27 +619,27 @@
 
 /* IMAGES */
 .spiderman-card {
-    background-image: url("../assets/spidermanPeter.jpg");
+    background-image: url("assets/spidermanPeter.jpg");
 }
 
 .maryjane-card {
-    background-image: url("../assets/maryJaneSpiderman.jpg");
+    background-image: url("assets/maryJaneSpiderman.jpg");
 }
 
 .greengoblin-card {
-    background-image: url("../assets/greenGoblin.jpg");
+    background-image: url("assets/greenGoblin.jpg");
 }
 
 .harry-card {
-    background-image: url("../assets/harryOsborn.jpg");
+    background-image: url("assets/harryOsborn.jpg");
 }
 
 .ben-card {
-    background-image: url("../assets/oncleBen.jpg");
+    background-image: url("assets/oncleBen.jpg");
 }
 
 .may-card {
-    background-image: url("../assets/tanteMay.jpg");
+    background-image: url("assets/tanteMay.jpg");
 }
 
 input[type="checkbox"] {
@@ -825,7 +825,7 @@ input[type="checkbox"] {
 
     background:
         linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.85)),
-        url("../assets/spidermanCitation.png");
+        url("assets/spidermanCitation.png");
 
     background-size: cover;
     background-position: center;
